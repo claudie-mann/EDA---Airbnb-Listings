@@ -1,4 +1,6 @@
 # EDA - Airbnb Listings
+## This project is now paused. 
+
 The goal of this project is to evaluate pricing, demand, and host activity trends to help a travel startup decide whether to expand services by analysing Airbnb data in Asheville, NC. 
 There are three sets of data available for analyses: 
 
